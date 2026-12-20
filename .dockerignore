@@ -1,0 +1,5 @@
+.git
+.env
+bot.env
+data
+README*.local

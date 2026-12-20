@@ -1,0 +1,8 @@
+# Secrets and runtime state
+.env
+bot.env
+data/
+
+# Local/editor files
+.DS_Store
+*.log
